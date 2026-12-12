@@ -43,11 +43,9 @@
 <polygon points="450,344.0 520.0,380 450,416.0 380.0,380" fill="#fff" stroke="#000" stroke-width="1.8"/>
 <text x="450" y="384" text-anchor="middle" font-size="12" fill="#000">genera</text>
 <polygon points="275,434.0 345.0,470 275,506.0 205.0,470" fill="#fff" stroke="#000" stroke-width="1.8"/>
-<text x="275" y="467" text-anchor="middle" font-size="12" fill="#000">se presenta</text>
-<text x="275" y="481" text-anchor="middle" font-size="12" fill="#000">en</text>
+<text x="275" y="474" text-anchor="middle" font-size="12" fill="#000">clasifica</text>
 <polygon points="625,434.0 695.0,470 625,506.0 555.0,470" fill="#fff" stroke="#000" stroke-width="1.8"/>
-<text x="625" y="467" text-anchor="middle" font-size="12" fill="#000">se registra</text>
-<text x="625" y="481" text-anchor="middle" font-size="12" fill="#000">en</text>
+<text x="625" y="474" text-anchor="middle" font-size="12" fill="#000">alimenta</text>
 <polygon points="275,524.0 345.0,560 275,596.0 205.0,560" fill="#fff" stroke="#000" stroke-width="1.8"/>
 <polygon points="275,533.0 334.0,560 275,587.0 216.0,560" fill="none" stroke="#000" stroke-width="1.4"/>
 <text x="275" y="564" text-anchor="middle" font-size="12" fill="#000">incluye</text>
@@ -57,8 +55,7 @@
 <polygon points="275,614.0 345.0,650 275,686.0 205.0,650" fill="#fff" stroke="#000" stroke-width="1.8"/>
 <text x="275" y="654" text-anchor="middle" font-size="12" fill="#000">realiza</text>
 <polygon points="450,704.0 520.0,740 450,776.0 380.0,740" fill="#fff" stroke="#000" stroke-width="1.8"/>
-<text x="450" y="737" text-anchor="middle" font-size="12" fill="#000">se factura</text>
-<text x="450" y="751" text-anchor="middle" font-size="12" fill="#000">en</text>
+<text x="450" y="744" text-anchor="middle" font-size="12" fill="#000">requiere</text>
 <rect x="30.0" y="85.0" width="140" height="50" rx="4" fill="#fff" stroke="#000" stroke-width="2.2"/>
 <text x="100" y="115" text-anchor="middle" font-size="13" font-weight="700" fill="#000">PRODUCTOR</text>
 <rect x="380.0" y="85.0" width="140" height="50" rx="4" fill="#fff" stroke="#000" stroke-width="2.2"/>

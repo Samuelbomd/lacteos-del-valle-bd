@@ -112,12 +112,12 @@ Cada asociación se justifica con una regla. Las cardinalidades se leen de A hac
 | 5      | exige          | RECEPCION     | 1:N       | PRUEBA_CALIDAD                    | R8        |
 | 6      | abastece       | RECEPCION     | 1:N       | PRODUCCION                        | R9        |
 | 7      | genera         | PRODUCCION    | 1:N       | LOTE_PRODUCTO                     | R10       |
-| 8      | se presenta en | PRODUCTO      | 1:N       | LOTE_PRODUCTO                     | R1        |
-| 9      | se registra en | LOTE_PRODUCTO | 1:N       | INVENTARIO                        | R13       |
+| 8      | clasifica      | PRODUCTO      | 1:N       | LOTE_PRODUCTO                     | R1        |
+| 9      | alimenta       | LOTE_PRODUCTO | 1:N       | INVENTARIO                        | R13       |
 | 10     | realiza        | CLIENTE       | 1:N       | PEDIDO                            | R5, R6    |
 | 11     | incluye        | PEDIDO        | N:M       | PRODUCTO (vía DETALLE_PEDIDO)     | R11       |
 | 12     | despacha       | PEDIDO        | N:M       | INVENTARIO (vía DETALLE_DESPACHO) | R7, R14   |
-| 13     | se factura en  | PEDIDO        | 1:1       | FACTURA                           | R15       |
+| 13     | requiere       | PEDIDO        | 1:1       | FACTURA                           | R15       |
 
 **Camino de trazabilidad hacia adelante (RI-01):** PRODUCCION → LOTE_PRODUCTO → INVENTARIO → DETALLE_DESPACHO → PEDIDO → CLIENTE.
 

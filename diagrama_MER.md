@@ -15,14 +15,14 @@ erDiagram
     RECEPCION ||--o{ PRUEBA_CALIDAD : exige
     RECEPCION ||--o{ PRODUCCION : abastece
     PRODUCCION ||--o{ LOTE_PRODUCTO : genera
-    PRODUCTO ||--o{ LOTE_PRODUCTO : "se presenta en"
-    LOTE_PRODUCTO ||--o{ INVENTARIO : "se registra en"
+    PRODUCTO ||--o{ LOTE_PRODUCTO : clasifica
+    LOTE_PRODUCTO ||--o{ INVENTARIO : alimenta
     CLIENTE ||--o{ PEDIDO : realiza
     PEDIDO ||--o{ DETALLE_PEDIDO : incluye
-    PRODUCTO ||--o{ DETALLE_PEDIDO : "se pide en"
+    PRODUCTO ||--o{ DETALLE_PEDIDO : integra
     PEDIDO ||--o{ DETALLE_DESPACHO : despacha
-    INVENTARIO ||--o{ DETALLE_DESPACHO : "se despacha en"
-    PEDIDO ||--o| FACTURA : "se factura en"
+    INVENTARIO ||--o{ DETALLE_DESPACHO : surte
+    PEDIDO ||--o| FACTURA : requiere
 
     PRODUCTOR {
         int id_productor PK
