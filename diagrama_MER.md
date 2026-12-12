@@ -12,17 +12,17 @@ erDiagram
     CENTRO_ACOPIO ||--o{ TANQUE : tiene
     FINCA ||--o{ RECEPCION : origina
     TANQUE ||--o{ RECEPCION : almacena
-    RECEPCION ||--o{ PRUEBA_CALIDAD : "se somete a"
-    RECEPCION ||--o{ LOTE_PRODUCCION : "da origen a"
-    LOTE_PRODUCCION ||--o{ LOTE_PRODUCTO : genera
+    RECEPCION ||--o{ PRUEBA_CALIDAD : exige
+    RECEPCION ||--o{ PRODUCCION : abastece
+    PRODUCCION ||--o{ LOTE_PRODUCTO : genera
     PRODUCTO ||--o{ LOTE_PRODUCTO : "se presenta en"
     LOTE_PRODUCTO ||--o{ INVENTARIO : "se registra en"
     CLIENTE ||--o{ PEDIDO : realiza
     PEDIDO ||--o{ DETALLE_PEDIDO : incluye
     PRODUCTO ||--o{ DETALLE_PEDIDO : "se pide en"
-    PEDIDO ||--o{ ENTREGA : "se atiende con"
-    ENTREGA ||--o{ DETALLE_ENTREGA : despacha
-    LOTE_PRODUCTO ||--o{ DETALLE_ENTREGA : "sale en"
+    PEDIDO ||--o{ DETALLE_DESPACHO : despacha
+    INVENTARIO ||--o{ DETALLE_DESPACHO : "se despacha en"
+    PEDIDO ||--o| FACTURA : "se factura en"
 
     PRODUCTOR {
         int id_productor PK
@@ -64,11 +64,11 @@ erDiagram
         float valor
         date fecha_prueba
     }
-    LOTE_PRODUCCION {
-        int id_lote PK
+    PRODUCCION {
+        int id_produccion PK
         int id_recepcion FK
-        date fecha_lote
-        float volumen_litros
+        date fecha_produccion
+        float volumen_leche_litros
         string tipo_leche
     }
     PRODUCTO {
@@ -80,7 +80,7 @@ erDiagram
     }
     LOTE_PRODUCTO {
         int id_lote_producto PK
-        int id_lote FK
+        int id_produccion FK
         int id_producto FK
         float cantidad_producida
         date fecha_vencimiento
@@ -107,14 +107,16 @@ erDiagram
         float cantidad
         float precio_unitario
     }
-    ENTREGA {
-        int id_entrega PK
-        int id_pedido FK
-        date fecha_entrega
+    FACTURA {
+        int id_factura PK
+        int id_pedido FK, UK
+        string numero_factura UK
+        date fecha_emision
     }
-    DETALLE_ENTREGA {
-        int id_entrega PK, FK
-        int id_lote_producto PK, FK
-        float cantidad_entregada
+    DETALLE_DESPACHO {
+        int id_pedido PK, FK
+        int id_inventario PK, FK
+        float cantidad_despachada
+        date fecha_despacho
     }
 ```
